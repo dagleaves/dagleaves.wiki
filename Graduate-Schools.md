@@ -6,16 +6,23 @@ I am restricting my search to countries where Mandarin Chinese is the primary la
 - China
 - Singapore
 
+[CSRankings](https://csrankings.org/#/fromyear/2017/toyear/2023/index?ai&mlmining&nlp&inforet&asia) has been extremely useful for finding professors doing research I am interested in.
+
 ## Universities in China
 
 <details>
-<summary>Beijing University of Technology - [November 1, 2023 - December 23, 2023)</Summary>
+<summary>Beijing University of Technology - [November 1, 2023 - December 23, 2023]</Summary>
 
 https://bjutcie.bjut.edu.cn/en/Admission/Degree_programs.htm
 
 Degree: Master of Science in Artificial Intelligence (MSAI)  
 Duration: 2 years  
 Cost: $6,171.82 USD / year  
+
+#### Scholarships
+
+- [Chinese Government Scholarship](http://studyinchina.csc.edu.cn/)
+- [Beijing Government Scholarship](http://bjut.17gz.org/)
 
 #### Requirements
 1. Application form（completed online at http://bjut.17gz.org）
@@ -40,6 +47,29 @@ Cost: $6,171.82 USD / year
 </details>
 </details>
 
+<details>
+<summary>University of Chinese Academy of Science - [Unknown]</Summary>
+
+https://adis.ucas.ac.cn/usersManager/changecn_en.do?pageName=users/login/login_en
+
+Degree: Master of Science in Computer Science
+Duration:  
+Cost: 
+
+#### Scholarships
+
+
+#### Requirements
+1. Application form
+
+<details>
+<summary>Professors of Interest</summary>
+
+- [Jun Zhao](http://nlpr-web.ia.ac.cn/cip/english/~junzhao/index.html)
+- [Kang Liu](http://www.nlpr.ia.ac.cn/cip/~liukang/index.html)
+
+</details>
+</details>
 
 ## Universities in Singapore
 
