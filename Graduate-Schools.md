@@ -12,3 +12,20 @@ I am restricting my search to countries where Mandarin Chinese is the primary la
 
 ## Universities in Singapore
 
+<details>
+<summary>National University of Singapore (NUS) - December 15, 2023</Summary>
+
+https://www.comp.nus.edu.sg/programmes/pg/phdcs/application/
+
+#### Requirements
+- Personal Statement
+- CV
+- Passport
+- GRE Score
+- 2 Letters of Recommendation
+
+<details>
+<summary>Professors of Interest</summary>
+</details>
+
+</details>
