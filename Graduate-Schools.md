@@ -8,18 +8,49 @@ I am restricting my search to countries where Mandarin Chinese is the primary la
 
 ## Universities in China
 
+<details>
+<summary>Beijing University of Technology - [November 1, 2023 - December 23, 2023)</Summary>
+
+https://bjutcie.bjut.edu.cn/en/Admission/Degree_programs.htm
+
+Degree: Master of Science in Artificial Intelligence (MSAI)  
+Duration: 2 years  
+Cost: $6,171.82 USD / year  
+
+#### Requirements
+1. Application form（completed online at http://bjut.17gz.org）
+2. Personal information page in the passport (Expiry date later than 30 September 2023)
+3. Highest Education Diploma (notarized photocopy or original one in Chinese or English) or Certificate (in Chinese or English) of expected graduation date from the high school
+4. Notarized transcripts from including for all years from undergraduate study (in Chinese or English)
+5. Study/Research Plan (more than 1000 words)
+6. Two reference letters (associate professor or above title)
+7. Supervisor Acceptance Letter
+8. Curriculum Vitae
+9. Photocopy of Language Certificate
+10. Photocopy of Foreigner Physical Examination Form
+11. Non-criminal Record Certificate
+12. Certificate from the financial guarantor of the applicant and bank statement
+
+<details>
+<summary>Professors of Interest</summary>
+
+[Du Yongping](https://english.bjut.edu.cn/info/1330/4944.htm)
+[Fu Pengbin](https://english.bjut.edu.cn/info/1331/4953.htm)
+
+</details>
+</details>
 
 
 ## Universities in Singapore
 
 <details>
-<summary>National University of Singapore (NUS) - December 15, 2023</Summary>
+<summary>National University of Singapore (NUS) - [Now - December 15, 2023]</Summary>
 
 https://www.comp.nus.edu.sg/programmes/pg/phdcs/application/
 
-Degree: Master of Computing - Artificial Intelligence
-Duration: 1.5 years
-Cost: $38,509.03 USD
+Degree: Master of Computing - Artificial Intelligence  
+Duration: 1.5 years  
+Cost: $38,509.03 USD  
 
 #### Requirements
 - Personal Statement
@@ -31,18 +62,17 @@ Cost: $38,509.03 USD
 <details>
 <summary>Professors of Interest</summary>
 </details>
-
 </details>
 
 
 <details>
-<summary>Nanyang Technilogical University (NTU) - </Summary>
+<summary>Nanyang Technilogical University (NTU) - [November, 2023 - Unknown]</Summary>
 
-https://www.comp.nus.edu.sg/programmes/pg/phdcs/application/
+https://www.ntu.edu.sg/education/graduate-programme/master-of-science-in-artificial-intelligence
 
-Degree: Master of Science in Artificial Intelligence (MSAI)
-Duration: 1 year
-Cost: $43,367.91 USD
+Degree: Master of Science in Artificial Intelligence (MSAI)  
+Duration: 1 year  
+Cost: $43,367.91 USD  
 
 #### Requirements
 - Personal Statement
@@ -54,5 +84,4 @@ Cost: $43,367.91 USD
 <details>
 <summary>Professors of Interest</summary>
 </details>
-
 </details>
