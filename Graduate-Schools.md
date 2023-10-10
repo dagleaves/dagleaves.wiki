@@ -17,6 +17,33 @@ I am restricting my search to countries where Mandarin Chinese is the primary la
 
 https://www.comp.nus.edu.sg/programmes/pg/phdcs/application/
 
+Degree: Master of Computing - Artificial Intelligence
+Duration: 1.5 years
+Cost: $38,509.03 USD
+
+#### Requirements
+- Personal Statement
+- CV
+- Passport
+- GRE Score
+- 2 Letters of Recommendation
+
+<details>
+<summary>Professors of Interest</summary>
+</details>
+
+</details>
+
+
+<details>
+<summary>Nanyang Technilogical University (NTU) - </Summary>
+
+https://www.comp.nus.edu.sg/programmes/pg/phdcs/application/
+
+Degree: Master of Science in Artificial Intelligence (MSAI)
+Duration: 1 year
+Cost: $43,367.91 USD
+
 #### Requirements
 - Personal Statement
 - CV
