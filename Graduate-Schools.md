@@ -11,6 +11,46 @@ I am restricting my search to countries where Mandarin Chinese is the primary la
 ## Universities in China
 
 <details>
+<summary>Tsinghua University - [October 8, 2023 - December 31, 2023]</Summary>
+
+https://ac.cs.tsinghua.edu.cn/application.html
+
+https://yzbm.tsinghua.edu.cn/intlLogin
+
+Degree: Master of Science in Advanced Computing 
+Duration: 2-3 years  
+Cost: $5,482.46 USD / year  
+
+#### Scholarships
+
+- [Chinese Government Scholarship](http://studyinchina.csc.edu.cn/)
+- [Beijing Government Scholarship](http://bjut.17gz.org/)
+
+#### Requirements
+1. Personal statement
+2. Degree certificate and degree authentication
+3. Academic transcript
+4. Two academic recommendation letters
+5. Passport
+
+
+<details>
+<summary>Professors of Interest</summary>
+
+- [Zhiyuan Liu](http://thunlp.org/~lzy/)
+- [Maosong Sun](https://scholar.google.com/citations?hl=en&user=zIgT0HMAAAAJ&view_op=list_works&sortby=pubdate)
+    - I have related work to https://scholar.google.com/citations?view_op=view_citation&hl=en&user=zIgT0HMAAAAJ&sortby=pubdate&citation_for_view=zIgT0HMAAAAJ:-c_eYhz9dBkC in LanguageAssistant for language learning.
+- [Jie Tang](https://keg.cs.tsinghua.edu.cn/jietang/)
+- [Yiqun Liu](http://www.thuir.cn/group/~YQLiu/)
+- [Yuxiao Dong](https://keg.cs.tsinghua.edu.cn/yuxiao/#pubs)
+
+</details>
+
+</details>
+</details>
+
+
+<details>
 <summary>Beijing University of Technology - [November 1, 2023 - December 23, 2023]</Summary>
 
 https://bjutcie.bjut.edu.cn/en/Admission/Degree_programs.htm
@@ -91,6 +131,9 @@ Cost: $38,509.03 USD
 
 <details>
 <summary>Professors of Interest</summary>
+
+ - [Tat-Seng Chua](https://www.chuatatseng.com/)  
+ - [Hwee Tou Ng](https://www.comp.nus.edu.sg/~nght/)
 </details>
 </details>
 
