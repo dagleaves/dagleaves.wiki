@@ -5,8 +5,45 @@ I am currently looking into grad schools for a Master's in Computer Science/Arti
 I am restricting my search to countries where Mandarin Chinese is the primary language, as I am interested in improving my conversational Mandarin and living in one of these areas:
 - China
 - Singapore
+- Taiwan
 
 [CSRankings](https://csrankings.org/#/fromyear/2017/toyear/2023/index?ai&mlmining&nlp&inforet&asia) has been extremely useful for finding professors doing research I am interested in.
+
+## Universities in Taiwan
+
+<details>
+<summary>National Taiwan University - [October 6, 2023 - December 4, 2023]</Summary>
+
+https://oiasystem.ntu.edu.tw/globaladmission/foreign/index/index/id/KcG9xSQ6cj9w?lang=en
+
+Degree: Master of Science in Computer Science & Information Engineering
+Duration: 2 years  
+Cost: $4,140 USD / year  
+
+#### Scholarships
+
+- [International Student Scholarship by College of Electrical Engineering and Computer Science of National Taiwan University](https://admissions.ntu.edu.tw/apply/scholarships/)
+
+#### Requirements
+1. Research proposal
+2. Degree certificate and degree authentication
+3. Academic transcript
+4. Passport
+5. Statement of plan for learning chinese
+6. Two academic recommendation letters
+
+
+<details>
+<summary>Professors of Interest</summary>
+
+- [Shou-De Lin](https://www.csie.ntu.edu.tw/~sdlin/)
+- [Hsin-Hsi Chen](http://nlg.csie.ntu.edu.tw/advisor.php#contact)
+
+</details>
+
+</details>
+</details>
+
 
 ## Universities in China
 
