@@ -45,6 +45,41 @@ Cost: $4,140 USD / year
 </details>
 
 
+<details>
+<summary>National Taiwan University of Science and Technology - [February 1, 2024 - March 1, 2024]</Summary>
+
+https://admissions.ntust.edu.tw/index/index
+
+Laboratory Internship: https://oia-r.ntust.edu.tw/p/412-1060-8921.php?Lang=en
+
+Degree: Master of Science in Computer Science & Information Engineering
+Duration: 1-4 years  
+Cost: $1,667.60 USD / year  
+
+#### Scholarships
+
+- [NTUST Scholarship](https://oia-r.ntust.edu.tw/p/412-1060-8931.php?Lang=en)
+- [Taiwan Scholarship](https://taiwanscholarship.moe.gov.tw/web/pages.aspx?p=7)
+
+#### Requirements
+1. Research proposal
+2. Degree certificate and degree authentication
+3. Academic transcript
+4. Passport
+5. Two academic recommendation letters
+
+
+<details>
+<summary>Professors of Interest</summary>
+
+- [Kuan-Yu Chen](https://faculty.csie.ntust.edu.tw/~kychen/#one)
+
+</details>
+
+</details>
+</details>
+
+
 ## Universities in China
 
 <details>
